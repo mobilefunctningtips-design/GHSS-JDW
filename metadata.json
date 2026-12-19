@@ -1,0 +1,6 @@
+{
+  "name": "GHBS Smart School Portal",
+  "description": "Smart school management, student progress analytics, attendance, parent-teacher meetings, and AI school assistant for Government Higher Boys Secondary School Jamal Din Wali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
